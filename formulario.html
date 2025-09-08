@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteio para conhecer Max Verstappen</title>
+    <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <h2>Formulário de Participação</h2>
+        
+        <p class="section-description">Confira abaixo como foi o nosso último sorteio e inspire-se!</p>
+        
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/hVyJ48N19GQ?si=n0dcWprhDqNAAcRB"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <p class="call-to-action-text">Gostou? Para concorrer é muito fácil! Apenas preencha os campos abaixo com suas informações pessoais. Usaremos
+            esses dados para entrar em contato caso você seja o grande vencedor(a).</p>
+        
+        <h3>E pronto! Sua participação estará confirmada. Boa sorte!</h3>
+        
+        <form>
+            <fieldset>
+                <legend>Informações Pessoais</legend>
+
+                <div class="form-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="CPF">CPF:</label>
+                    <input type="text" id="CPF" name="CPF" pattern="[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}" placeholder="000.000.000-00" title="CPF">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(99) 99999-9999" pattern="[0-9]{2}-[0-9]{5}-[0-9]{4}">
+                </div>
+
+                <div class="form-group">
+                    <label for="nascimento">Data de Nascimento:</label>
+                    <input type="date" id="nascimento" name="nascimento">
+                </div>
+
+                <div class="form-group">
+                    <label for="instagram">Instagram:</label>
+                    <input type="text" id="instagram" name="instagram" placeholder="@Usuario" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="curiosidade">Curiosidade sobre Max Verstappen</label>
+                    <textarea id="curiosidade" name="usuario_comentario" rows="4"></textarea>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn-submit">Enviar</button>
+        </form>
+    </div>
+</body>
+</html>

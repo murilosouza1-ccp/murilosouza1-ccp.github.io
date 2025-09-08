@@ -1,0 +1,285 @@
+/* --- Importação da Fonte (Google Fonts) --- */
+/* Escolhi "Titillium Web", que tem uma pegada moderna e técnica, similar à da F1 */
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap');
+
+/* --- Variáveis de Cor e Estilo (Paleta F1) --- */
+:root {
+    --f1-red: #E10600;      /* O vermelho icônico da F1 */
+    --f1-dark-bg: #15151E;  /* Um fundo bem escuro, levemente azulado */
+    --f1-card-bg: #20202A;  /* Um cinza escuro para cards e elementos */
+    --f1-light-text: #FFFFFF;
+    --f1-secondary-text: #B0B0B0;
+    --f1-border-color: #333333;
+    --font-main: 'Titillium Web', sans-serif;
+}
+
+/* --- Estilos Globais e Reset --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--f1-dark-bg);
+    color: var(--f1-light-text);
+    line-height: 1.6;
+    /* Adiciona rolagem suave ao clicar nos links do menu */
+    scroll-behavior: smooth; 
+}
+
+/* --- Estrutura Principal --- */
+.container {
+    max-width: 1000px; /* Largura ideal para leitura */
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Adiciona um espaçamento entre as seções */
+main > div {
+    padding-top: 60px; /* Espaço para a âncora do menu não ficar colada no topo */
+    margin-top: -60px;
+}
+
+/* --- Cabeçalho e Navegação --- */
+header {
+    background-color: var(--f1-card-bg);
+    border-bottom: 2px solid var(--f1-red);
+    padding: 1rem 2rem;
+    text-align: center;
+    position: sticky; /* Menu fica fixo no topo ao rolar */
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+nav .menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+}
+
+/* AQUI ESTÁ A CORREÇÃO PRINCIPAL: Aplicamos a cor branca para links normais e visitados */
+nav .menu a, nav .menu a:visited {
+    color: var(--f1-light-text);
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding-bottom: 5px;
+    border-bottom: 3px solid transparent; 
+    transition: color 0.3s ease, border-bottom-color 0.3s ease;
+}
+
+nav .menu a:hover {
+    color: var(--f1-red);
+    border-bottom-color: var(--f1-red);
+}
+
+/* --- Conteúdo Principal (Artigos) --- */
+article {
+    background-color: var(--f1-card-bg);
+    border: 1px solid var(--f1-border-color);
+    border-left: 5px solid var(--f1-red); 
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+    border-radius: 4px;
+}
+
+article h2 {
+    font-size: 2.2rem;
+    color: var(--f1-light-text);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+article p {
+    color: var(--f1-secondary-text);
+    margin-bottom: 1.5rem;
+}
+
+article strong {
+    color: var(--f1-light-text);
+    font-weight: 600;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin: 1rem 0;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Estilização das listas de Títulos e Equipes */
+article ul {
+    list-style: none; 
+    padding-left: 20px;
+}
+
+article ul li {
+    padding-left: 25px;
+    position: relative;
+    margin-bottom: 1rem;
+    color: var(--f1-secondary-text);
+}
+
+/* Adiciona um ícone customizado (bandeira quadriculada) na frente do item da lista */
+article ul li::before {
+    content: '🏁';
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1.2rem;
+}
+
+/* --- Seção do Sorteio --- */
+.sorteio-section {
+    background-color: var(--f1-card-bg);
+    border-top: 3px solid var(--f1-red);
+    border-bottom: 3px solid var(--f1-red);
+    text-align: center;
+    padding: 3rem 2rem;
+    margin: 4rem 0;
+}
+
+.sorteio-section h2, .sorteio-section h3, .sorteio-section h4, .sorteio-section h5 {
+    color: var(--f1-light-text);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.sorteio-section h2 { font-size: 2.5rem; color: var(--f1-red); }
+.sorteio-section h4 { font-size: 1.5rem; }
+.sorteio-section p { color: var(--f1-secondary-text); }
+
+.sorteio-section ul {
+    list-style: none;
+    display: inline-block; 
+    text-align: left;
+    margin-bottom: 2rem;
+}
+
+.sorteio-section ul li {
+    padding-left: 25px;
+    position: relative;
+    margin-bottom: 0.5rem;
+}
+
+.sorteio-section ul li::before {
+    content: '🏆';
+    position: absolute;
+    left: 0;
+}
+
+/* Botão do Sorteio */
+.btn-sorteio {
+    display: inline-block;
+    background-color: var(--f1-red);
+    color: var(--f1-light-text);
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-sorteio:hover {
+    background-color: #ff1e16; 
+    transform: scale(1.05);
+}
+
+
+/* --- Rodapé --- */
+footer {
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
+    border-top: 1px solid var(--f1-border-color);
+}
+
+footer p {
+    font-size: 0.9rem;
+    color: var(--f1-secondary-text);
+}
+/* =================================================== */
+/* NOVO CÓDIGO PARA O CABEÇALHO - SUBSTITUA O ANTIGO */
+/* =================================================== */
+
+header {
+    background-color: var(--f1-card-bg);
+    border-bottom: 2px solid var(--f1-red);
+    padding: 1.5rem 2rem; 
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    /* A MÁGICA ACONTECE AQUI: Layout em Grid de 3 colunas */
+    display: grid;
+    grid-template-columns: 1fr auto 1fr; 
+    align-items: center; 
+}
+
+/* --- Coluna da Esquerda: O Logo --- */
+.header-logo {
+    grid-column: 1; 
+    justify-self: start; 
+}
+
+.header-logo img {
+    height: 200px; 
+    width: auto;
+    display: block;
+}
+
+/* --- Coluna do Centro: Título e Menu --- */
+.header-center {
+    grid-column: 2; 
+    text-align: center;
+}
+
+.header-center h1 {
+    font-size: 1.8rem; 
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 0.8rem;
+    letter-spacing: 2px;
+}
+
+/* Estilo da navegação dentro do bloco central */
+nav .menu {
+    list-style: none;
+    display: flex;
+    justify-content: center; 
+}
+
+nav .menu a, nav .menu a:visited {
+    color: var(--f1-light-text);
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding-bottom: 5px;
+    border-bottom: 3px solid transparent;
+    transition: color 0.3s ease, border-bottom-color 0.3s ease;
+}
+
+nav .menu a:hover {
+    color: var(--f1-red);
+    border-bottom-color: var(--f1-red);
+}

@@ -1,0 +1,252 @@
+/* --- Importação da Fonte e Variáveis de Cor (Tema F1) --- */
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap');
+
+:root {
+    --f1-red: #E10600;
+    --f1-dark-bg: #15151E;
+    --f1-card-bg: #20202A;
+    --f1-light-text: #FFFFFF;
+    --f1-secondary-text: #B0B0B0;
+    --f1-border-color: #333333;
+    --font-main: 'Titillium Web', sans-serif;
+}
+
+/* --- Estilos Globais da Página --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--f1-dark-bg);
+    color: var(--f1-light-text);
+    padding: 2rem 1rem; /* Espaçamento geral */
+    display: flex; /* Para centralizar o container na tela, se houver espaço */
+    justify-content: center;
+    align-items: flex-start; /* Alinha o conteúdo ao topo */
+    min-height: 100vh; /* Garante que o body ocupa toda a altura da viewport */
+}
+
+/* --- Container Principal --- */
+.container {
+    max-width: 800px; /* Largura máxima do conteúdo */
+    width: 100%;
+    margin: 0 auto; /* Centraliza o container */
+    text-align: center; /* Centraliza textos e elementos de bloco */
+    background-color: var(--f1-card-bg); /* Fundo similar a um card da F1 */
+    border: 1px solid var(--f1-border-color);
+    border-top: 5px solid var(--f1-red); /* Borda vermelha no topo */
+    border-radius: 8px; /* Cantos arredondados */
+    padding: 2.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Sombra para profundidade */
+}
+
+/* --- Estilos do Conteúdo de Introdução --- */
+h2 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--f1-red);
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.section-description { /* Estilo para o parágrafo "Confira abaixo..." */
+    font-size: 1.1rem;
+    color: var(--f1-secondary-text);
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Estilo do Vídeo do YouTube --- */
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* Proporção 16:9 */
+    height: 0;
+    overflow: hidden;
+    max-width: 700px; /* Largura máxima para o vídeo */
+    width: 100%;
+    margin: 0 auto 2.5rem auto; /* Centraliza o vídeo e adiciona margem */
+    border: 2px solid var(--f1-border-color);
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.call-to-action-text { /* Estilo para o parágrafo "Gostou?? Para concorrer..." */
+    font-size: 1rem;
+    color: var(--f1-secondary-text);
+    margin-bottom: 1.5rem;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h3 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--f1-light-text);
+    text-transform: uppercase;
+    margin-top: 2rem;
+    margin-bottom: 2.5rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid var(--f1-red); /* Linha vermelha para destaque */
+    padding-bottom: 0.8rem;
+    display: inline-block; /* Para a linha ter o tamanho do texto */
+}
+
+/* --- Estilos do Formulário --- */
+form {
+    margin-top: 2rem;
+}
+
+fieldset {
+    border: 2px solid var(--f1-border-color);
+    background-color: var(--f1-dark-bg); /* Fundo mais escuro para o fieldset */
+    border-radius: 5px;
+    padding: 2rem;
+    text-align: left; /* Alinha o conteúdo do formulário à esquerda */
+    margin-bottom: 2rem;
+}
+
+legend {
+    color: var(--f1-red);
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0 1rem;
+    margin-left: 0.5rem; /* Ajusta o alinhamento da legenda */
+    background-color: var(--f1-dark-bg); /* Fundo da legenda para se destacar */
+    border-radius: 3px;
+}
+
+/* --- Estilos dos Grupos de Campo (Label + Input) --- */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    color: var(--f1-secondary-text);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+textarea {
+    width: 100%;
+    background-color: var(--f1-dark-bg);
+    border: 2px solid var(--f1-border-color);
+    color: var(--f1-light-text);
+    padding: 12px;
+    border-radius: 4px;
+    font-family: var(--font-main);
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Estilo para a data, para o texto não ficar cinza por padrão */
+input[type="date"] {
+    color-scheme: dark; /* Garante que o calendário pop-up seja escuro */
+}
+
+/* Efeito de FOCO: Quando o usuário clica no campo */
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--f1-red);
+    box-shadow: 0 0 10px rgba(225, 6, 0, 0.5);
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* --- Estilo do Botão de Envio --- */
+.btn-submit {
+    width: 100%;
+    background-color: var(--f1-red);
+    color: var(--f1-light-text);
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 1.5rem;
+}
+
+.btn-submit:hover {
+    background-color: #ff1e16;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(225, 6, 0, 0.4);
+}
+
+/* --- Responsividade Básica (Para Telas Menores) --- */
+@media (max-width: 768px) {
+    .container {
+        padding: 1.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+    }
+
+    legend {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    h3 {
+        font-size: 1.1rem;
+    }
+
+    .container {
+        padding: 1rem;
+    }
+}
+/* --- Estilo para a Logo no Formulário --- */
+.form-logo {
+    display: block;
+    max-width: 200px; /* <-- ALTERE ESTE VALOR PARA O TAMANHO DESEJADO */
+    height: auto;
+    margin: 2rem auto 2.5rem auto;
+    filter: drop-shadow(0 0 10px rgba(225, 6, 0, 0.4));
+}
+
+/* Ajuste para garantir que o container não fique colado na logo em telas menores */
+@media (max-width: 768px) {
+    .form-logo {
+        max-width: 120px; 
+        margin: 1.5rem auto 2rem auto;
+    }
+}
